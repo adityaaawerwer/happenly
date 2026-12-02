@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Happenly</title><link rel="stylesheet" href="{{url_for('static',filename='style.css')}}"></head><body>
+<nav><a class="brand" href="/">Happenly.</a><div class="navlinks"><a href="/discover">Discover</a><a href="/someday">Someday List</a><a href="/journal">Wins</a><a class="pill" href="/create">Create a Plan</a></div></nav>
+<main>{% block content %}{% endblock %}</main>
+<div class="mobile"><a href="/">Home</a><a href="/discover">Discover</a><a href="/create">＋</a><a href="/journal">Wins</a><a href="/someday">Someday</a></div>
+</body></html>
